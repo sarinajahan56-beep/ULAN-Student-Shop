@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- ===== HEAD: page settings, website icon, stylesheet ===== -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="ULan Student Shop: discounted University of Lancashire jumpers.">
@@ -13,25 +12,20 @@
     <title>Student Shop | Item Details</title>
 </head>
 <body>
-    <!-- ===== SKIP LINK (lets keyboard users jump to the content) ===== -->
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- ===== HEADER ===== -->
     <header class="site-header">
         <div class="header-inner">
-            <!-- Logo (links to the home page) and shop name -->
             <div class="navTitle">
                 <a class="logo-link" href="index.html"><img src="resources_2026/images/logo_reverse.png" width="1711" height="641" alt="University of Lancashire logo, go to the home page"></a>
                 <p class="site-name"><span>Student</span> <span>Shop</span></p>
             </div>
 
-            <!-- Burger menu button (opens and closes the menu) -->
             <button type="button" class="nav-toggle" id="navToggle" aria-controls="mainMenu" aria-expanded="false">
                 <span class="burger-bar"></span>
                 <span class="nav-toggle-text">Menu</span>
             </button>
 
-            <!-- Main menu (drops down from the burger button) -->
             <nav class="navLinks" id="mainMenu" aria-label="Main Navigation">
                 <ul>
                     <li><a href="index.html">Home</a></li>
@@ -42,20 +36,16 @@
         </div>
     </header>
 
-    <!-- ===== MAIN: ITEM PAGE ===== -->
     <main class="Content" id="main-content" tabindex="-1">
         <div class="breadcrumb-bar">
             <a href="products.html">&larr; Back to products</a>
         </div>
 
-        <!-- ===== ITEM DETAILS (filled in by script.js) ===== -->
         <div id="itemsMain"></div>
     </main>
 
-    <!-- ===== FOOTER ===== -->
     <footer>
         <div class="Footy">
-            <!-- Footer links -->
             <nav class="FootyLinks" aria-label="Footer navigation">
                 <h2>Links</h2>
                 <ul>
@@ -66,13 +56,11 @@
                     <li><a href="https://www.lancashire.ac.uk/" target="_blank" rel="noopener noreferrer">University website (opens in a new tab)</a></li>
                 </ul>
             </nav>
-            <!-- Footer contact details -->
             <div class="FootyContacts">
                 <h2>Contact</h2>
                 <p>Email: suinformation@uclan.ac.uk</p>
                 <p>Phone: 01772 89 3000</p>
             </div>
-            <!-- Footer location -->
             <div class="FootyLocation">
                 <h2>Location</h2>
                 <p>University of Lancashire Students' Union</p>
@@ -84,7 +72,6 @@
         </div>
     </footer>
 
-    <!-- ===== SCRIPTS (products.js has the jumpers, script.js does the rest) ===== -->
     <script src="products.js" defer></script>
     <script src="script.js" defer></script>
 </body>
