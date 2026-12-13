@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- ===== HEAD: page settings, website icon, stylesheet ===== -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="ULan Student Shop: discounted University of Lancashire jumpers.">
@@ -12,20 +13,25 @@
     <title>Student Shop | Home</title>
 </head>
 <body>
+    <!-- ===== SKIP LINK (lets keyboard users jump to the content) ===== -->
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
+    <!-- ===== HEADER ===== -->
     <header class="site-header">
         <div class="header-inner">
+            <!-- Logo (links to the home page) and shop name -->
             <div class="navTitle">
                 <a class="logo-link" href="index.html"><img src="resources_2026/images/logo_reverse.png" width="1711" height="641" alt="University of Lancashire logo, go to the home page"></a>
                 <p class="site-name"><span>Student</span> <span>Shop</span></p>
             </div>
 
+            <!-- Burger menu button (opens and closes the menu) -->
             <button type="button" class="nav-toggle" id="navToggle" aria-controls="mainMenu" aria-expanded="false">
                 <span class="burger-bar"></span>
                 <span class="nav-toggle-text">Menu</span>
             </button>
 
+            <!-- Main menu (drops down from the burger button) -->
             <nav class="navLinks" id="mainMenu" aria-label="Main Navigation">
                 <ul>
                     <li><a href="index.html" aria-current="page">Home</a></li>
@@ -36,6 +42,7 @@
         </div>
     </header>
 
+    <!-- ===== MAIN: WELCOME MESSAGE ===== -->
     <main class="Content" id="main-content" tabindex="-1">
         <section class="hero" aria-labelledby="welcome-title">
             <h1 class="homepageTitle" id="welcome-title">Welcome to the ULan Student Shop</h1>
@@ -50,6 +57,7 @@
             <p><a class="btn btn-primary" href="products.html">Shop jumpers</a></p>
         </section>
 
+        <!-- ===== MAIN: ABOUT THE UNIVERSITY ===== -->
         <section class="about" aria-labelledby="about-title">
             <h2 id="about-title">About the University of Lancashire</h2>
             <p class="homepage">
@@ -66,6 +74,7 @@
                 The Students' Union is run by students, for students. It supports clubs, societies, volunteering and student
                 voice across the University, and this shop is part of that work.
             </p>
+            <!-- Three fact cards -->
             <ul class="fact-grid">
                 <li class="fact-card fact-sunrise">
                     <h3>Founded in 1828</h3>
@@ -82,9 +91,11 @@
             </ul>
         </section>
 
+        <!-- ===== MAIN: VIDEOS (side by side) ===== -->
         <section class="video-section" aria-labelledby="video-title">
             <h2 id="video-title">Life at ULan</h2>
             <div class="video-row">
+                <!-- Video 1: local video file (HTML5 video tag) -->
                 <section class="video-block" aria-labelledby="video1-title">
                     <h3 class="video-caption" id="video1-title">Together</h3>
                     <div class="videoEmbed">
@@ -95,6 +106,7 @@
                     </div>
                 </section>
 
+                <!-- Video 2: YouTube video (iframe) -->
                 <section class="video-block" aria-labelledby="video2-title">
                     <h3 class="video-caption" id="video2-title">Our community</h3>
                     <div class="videoIframe" id="youtubeBox">
@@ -115,8 +127,10 @@
         </section>
     </main>
 
+    <!-- ===== FOOTER ===== -->
     <footer>
         <div class="Footy">
+            <!-- Footer links -->
             <nav class="FootyLinks" aria-label="Footer navigation">
                 <h2>Links</h2>
                 <ul>
@@ -127,11 +141,13 @@
                     <li><a href="https://www.lancashire.ac.uk/" target="_blank" rel="noopener noreferrer">University website (opens in a new tab)</a></li>
                 </ul>
             </nav>
+            <!-- Footer contact details -->
             <div class="FootyContacts">
                 <h2>Contact</h2>
                 <p>Email: suinformation@uclan.ac.uk</p>
                 <p>Phone: 01772 89 3000</p>
             </div>
+            <!-- Footer location -->
             <div class="FootyLocation">
                 <h2>Location</h2>
                 <p>University of Lancashire Students' Union</p>
@@ -143,7 +159,9 @@
         </div>
     </footer>
 
+    <!-- ===== SCRIPTS (products.js has the jumpers, script.js does the rest) ===== -->
     <script src="products.js" defer></script>
     <script src="script.js" defer></script>
 </body>
 </html>
+

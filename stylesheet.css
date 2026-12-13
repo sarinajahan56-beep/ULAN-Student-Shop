@@ -1,3 +1,4 @@
+/* ===== 1. COLOUR SECTION (all the colours of the website) ===== */
 :root {
     --sunrise:      rgb(244, 119, 33);
     --gold:         rgb(242, 190, 26);
@@ -9,12 +10,14 @@
 
 }
 
+/* ===== 2. BASE (reset, page body, headings) ===== */
 *,
 *::before,
 *::after {
     box-sizing: border-box;
 }
 
+/* ----- Page body ----- */
 body {
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
@@ -32,6 +35,7 @@ a {
     color: var(--primary-grey);
 }
 
+/* ----- Main content area ----- */
 .Content {
     width: 100%;
     max-width: 1100px;
@@ -43,6 +47,7 @@ a {
     outline: none;
 }
 
+/* ----- Page headings ----- */
 .page-heading {
     margin: 0 0 0.5rem 0;
     font-size: 2rem;
@@ -64,6 +69,7 @@ a {
     max-width: 700px;
 }
 
+/* ===== 3. ACCESSIBILITY (focus outline, hidden text, skip link) ===== */
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
@@ -74,6 +80,7 @@ summary:focus-visible,
     box-shadow: 0 0 0 6px var(--primary-grey);
 }
 
+/* ----- Text only screen readers can see ----- */
 .visually-hidden {
     position: absolute;
     width: 1px;
@@ -86,6 +93,7 @@ summary:focus-visible,
     border: 0;
 }
 
+/* ----- Skip to main content link ----- */
 .skip-link {
     position: absolute;
     left: 0.5rem;
@@ -102,6 +110,7 @@ summary:focus-visible,
     top: 0;
 }
 
+/* ===== 4. BUTTONS ===== */
 .btn {
     display: inline-block;
 
@@ -116,6 +125,7 @@ summary:focus-visible,
     transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.1s ease;
 }
 
+/* ----- Button colours ----- */
 .btn-primary {
     background-color: var(--gold);
     color: var(--primary-grey);
@@ -158,6 +168,7 @@ summary:focus-visible,
     transform: none;
 }
 
+/* ----- Button that looks like a link ----- */
 .link-btn {
     padding: 0.5rem 0;
     min-height: 44px;
@@ -169,12 +180,14 @@ summary:focus-visible,
     cursor: pointer;
 }
 
+/* ===== 5. HEADER (logo, shop name, burger menu) ===== */
 .site-header {
     background-color: var(--primary-grey);
     border-bottom: 6px solid var(--sunrise);
     width: 100%;
 }
 
+/* ----- Header layout ----- */
 .header-inner {
     position: relative;
     max-width: 1100px;
@@ -192,6 +205,7 @@ summary:focus-visible,
     gap: 0.75rem;
 }
 
+/* ----- Logo ----- */
 .logo-link {
     display: block;
     line-height: 0;
@@ -204,6 +218,7 @@ summary:focus-visible,
     display: block;
 }
 
+/* ----- Shop name next to the logo ----- */
 .site-name {
     margin: 0;
     padding-left: 0.85rem;
@@ -220,6 +235,7 @@ summary:focus-visible,
     display: block;
 }
 
+/* ----- Drop-down menu ----- */
 .js .navLinks {
     display: none;
     position: absolute;
@@ -248,6 +264,7 @@ summary:focus-visible,
     gap: 0.25rem;
 }
 
+/* ----- Menu links ----- */
 .navLinks a {
     display: block;
     padding: 0.6rem 0.9rem;
@@ -267,6 +284,7 @@ summary:focus-visible,
     border-bottom-color: var(--sunrise);
 }
 
+/* ----- Cart count badge (number set by script.js) ----- */
 .cart-count {
     display: inline-block;
     min-width: 1.5rem;
@@ -284,6 +302,7 @@ summary:focus-visible,
     display: none;
 }
 
+/* ----- Burger menu button and icon ----- */
 .js .nav-toggle {
     display: flex;
     align-items: center;
@@ -323,10 +342,12 @@ summary:focus-visible,
 .burger-bar::before { top: -8px; }
 .burger-bar::after  { top: 8px; }
 
+/* ----- Burger icon turns into an X when the menu is open ----- */
 .nav-toggle[aria-expanded="true"] .burger-bar         { background-color: transparent; }
 .nav-toggle[aria-expanded="true"] .burger-bar::before { transform: translateY(8px) rotate(45deg); }
 .nav-toggle[aria-expanded="true"] .burger-bar::after  { transform: translateY(-8px) rotate(-45deg); }
 
+/* ===== 6. HOME PAGE (welcome, about, fact cards, videos) ===== */
 .hero {
     padding: 2rem;
     margin-bottom: 2.5rem;
@@ -359,10 +380,12 @@ p.homepage {
     margin: 0 0 1rem 0;
 }
 
+/* ----- About the University ----- */
 .about {
     margin-bottom: 2.5rem;
 }
 
+/* ----- Fact cards ----- */
 .fact-grid {
     list-style: none;
     margin: 1.5rem 0 0 0;
@@ -394,6 +417,7 @@ p.homepage {
 .fact-gold    { border-top-color: var(--gold); }
 .fact-sky     { border-top-color: var(--sky); }
 
+/* ----- Two videos side by side ----- */
 .video-row {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -413,6 +437,7 @@ p.homepage {
     border-bottom: 4px solid var(--gold);
 }
 
+/* ----- Local video ----- */
 .videoEmbed video {
     width: 100%;
     aspect-ratio: 16 / 9;
@@ -421,6 +446,7 @@ p.homepage {
     background-color: var(--primary-grey);
 }
 
+/* ----- YouTube video ----- */
 .videoIframe {
     position: relative;
     height: 0;
@@ -438,6 +464,7 @@ p.homepage {
     border-radius: 6px;
 }
 
+/* ----- YouTube fallback panel (script.js shows it when the page is opened from a file) ----- */
 .video-offline {
     position: absolute;
     top: 0;
@@ -464,6 +491,7 @@ p.homepage {
     font-size: 0.95rem;
 }
 
+/* ===== 7. FOOTER ===== */
 footer {
     background-color: var(--primary-grey);
     border-top: 6px solid var(--gold);
@@ -507,6 +535,7 @@ footer {
     color: var(--white);
 }
 
+/* ===== 8. PRODUCTS PAGE (filter, product cards, stock labels) ===== */
 .toolbar {
     display: flex;
     flex-wrap: wrap;
@@ -550,6 +579,7 @@ footer {
     font-weight: bold;
 }
 
+/* ----- Product grid and cards ----- */
 #productGrid {
     width: 100%;
     display: grid;
@@ -588,6 +618,7 @@ img.arrPic {
     object-fit: contain;
 }
 
+/* ----- Badges (Save and Out of stock) ----- */
 .badge {
     position: absolute;
     top: 0.5rem;
@@ -619,6 +650,7 @@ img.arrPic {
     color: var(--primary-grey);
 }
 
+/* ----- Stock labels ----- */
 .stock-label {
     display: inline-block;
     align-self: flex-start;
@@ -645,6 +677,7 @@ img.arrPic {
     margin: 0 0 0.75rem 0;
 }
 
+/* ----- Prices ----- */
 .price-now {
     font-size: 1.35rem;
     font-weight: bold;
@@ -654,6 +687,7 @@ img.arrPic {
     margin-left: 0.4rem;
 }
 
+/* ----- Out of stock cards ----- */
 .product.out-of-stock {
     background-color: rgb(244, 245, 249);
 }
@@ -663,6 +697,7 @@ img.arrPic {
     filter: grayscale(0.8);
 }
 
+/* ----- Card buttons and messages ----- */
 .card-actions {
     display: flex;
     gap: 0.5rem;
@@ -689,6 +724,7 @@ img.arrPic {
 .msg-ok    { padding-left: 0.5rem; border-left: 5px solid var(--sky); }
 .msg-error { padding-left: 0.5rem; border-left: 5px solid var(--sunrise); }
 
+/* ----- Message boxes ----- */
 .message-box {
     padding: 2rem 1rem;
     text-align: center;
@@ -705,6 +741,7 @@ img.arrPic {
     margin-top: 0;
 }
 
+/* ===== 9. ITEM PAGE AND CART PAGE ===== */
 .breadcrumb-bar {
     margin-bottom: 1.25rem;
 }
@@ -722,6 +759,7 @@ img.arrPic {
     background-color: var(--gold);
 }
 
+/* ----- Item details ----- */
 .item-detail-card {
     display: flex;
     flex-wrap: wrap;
@@ -789,6 +827,7 @@ img.arrPic {
     align-self: flex-start;
 }
 
+/* ----- Cart layout ----- */
 .cart-layout {
     display: grid;
     grid-template-columns: 1fr 340px;
@@ -807,6 +846,7 @@ img.arrPic {
     margin-bottom: 1rem;
 }
 
+/* ----- Cart rows ----- */
 .cart-item {
     display: grid;
     grid-template-columns: 90px 1fr auto auto auto;
@@ -853,6 +893,7 @@ img.arrPic {
     font-weight: bold;
 }
 
+/* ----- Quantity buttons ----- */
 .qty-control {
     display: flex;
     align-items: center;
@@ -884,6 +925,7 @@ img.arrPic {
     text-align: center;
 }
 
+/* ----- Order summary ----- */
 .cart-summary {
     padding: 1.25rem;
     background-color: var(--light-sky);
@@ -924,6 +966,13 @@ img.arrPic {
     font-weight: bold;
 }
 
+/* ----- Checkout button ----- */
+.checkout-btn {
+    width: 100%;
+    margin-bottom: 1.5rem;
+}
+
+/* ----- Discount code form ----- */
 .discount-form label {
     display: block;
     margin-bottom: 0.25rem;
@@ -944,12 +993,14 @@ img.arrPic {
     display: none;
 }
 
+/* ===== 10. MEDIA QUERIES (for different screen sizes) ===== */
 @media (prefers-reduced-motion: reduce) {
     * {
         transition: none !important;
     }
 }
 
+/* ----- Tablet ----- */
 @media (max-width: 900px) {
     #productGrid {
         grid-template-columns: repeat(2, 1fr);
@@ -960,6 +1011,7 @@ img.arrPic {
     }
 }
 
+/* ----- Mobile ----- */
 @media (max-width: 768px) {
     .navTitle {
         flex: 1;
@@ -995,6 +1047,7 @@ img.arrPic {
     }
 }
 
+/* ----- Small phone ----- */
 @media (max-width: 600px) {
     #productGrid {
         grid-template-columns: 1fr;
@@ -1036,3 +1089,4 @@ img.arrPic {
         grid-column: 1 / 3;
     }
 }
+

@@ -2,9 +2,9 @@
 
 This is my website for the Student Union Shop assignment (CO1707 Web Technologies). The shop sells old University of Lancashire jumpers at a discount. I only used HTML, CSS and JavaScript, no frameworks or libraries.
 
-Name: [add your name]
-Student number: [add your student number]
-GitHub: [add your repository link]
+Name: Sarina Jahan Abha
+Student number: 21431057
+GitHub: https://github.com/sarinajahan56-beep/ULAN-Student-Shop/
 
 ## How to open it
 
@@ -67,4 +67,6 @@ I still need to run all four pages through https://validator.w3.org/ and the CSS
 
 ## References
 
-[add the websites and books you used here]
+1. https://www.w3schools.com/html/default.asp
+2. https://www.w3schools.com/css/default.asp
+3. https://www.w3schools.com/js/default.asp
