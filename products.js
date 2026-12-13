@@ -1,5 +1,3 @@
-// ===== PRODUCT DATA: the nine jumpers =====
-// Each one has: id, name, colour, price now, price before, stock (0 = sold out), description and picture
 var products = [
     { id: 1, name: "ULan Varsity Jumper", colour: "Red", price: 24.99, wasPrice: 34.99, stock: 12,
       description: "A heavyweight crew-neck jumper in Red with the ULan varsity logo across the chest. Soft brushed inside for cold lectures.",
