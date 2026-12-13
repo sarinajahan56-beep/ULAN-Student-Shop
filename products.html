@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ===== HEAD: page settings, website icon, stylesheet ===== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ULan Student Shop: discounted University of Lancashire jumpers.">
+    <link rel="icon" type="image/png" sizes="192x192" href="resources_2026/images/favicon.png">
+    <link rel="icon" type="image/x-icon" href="resources_2026/images/favicon.ico">
+    <link rel="apple-touch-icon" href="resources_2026/images/favicon.png">
+    <link rel="stylesheet" href="stylesheet.css">
+    <script>document.documentElement.className = "js";</script>
+    <title>Student Shop | Products</title>
+</head>
+<body>
+    <!-- ===== SKIP LINK (lets keyboard users jump to the content) ===== -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="header-inner">
+            <!-- Logo (links to the home page) and shop name -->
+            <div class="navTitle">
+                <a class="logo-link" href="index.html"><img src="resources_2026/images/logo_reverse.png" width="1711" height="641" alt="University of Lancashire logo, go to the home page"></a>
+                <p class="site-name"><span>Student</span> <span>Shop</span></p>
+            </div>
+
+            <!-- Burger menu button (opens and closes the menu) -->
+            <button type="button" class="nav-toggle" id="navToggle" aria-controls="mainMenu" aria-expanded="false">
+                <span class="burger-bar"></span>
+                <span class="nav-toggle-text">Menu</span>
+            </button>
+
+            <!-- Main menu (drops down from the burger button) -->
+            <nav class="navLinks" id="mainMenu" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" aria-current="page">Products</a></li>
+                    <li><a href="cart.html" id="cartLink">Cart <span class="cart-count" id="cartCount" hidden></span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== MAIN: PRODUCTS PAGE ===== -->
+    <main class="Content" id="main-content" tabindex="-1">
+        <h1 class="page-heading">Products</h1>
+        <p class="page-intro">Discounted jumpers from the old branding. Choose a jumper to see more details.</p>
+
+        <!-- ===== FILTER: in stock only checkbox ===== -->
+        <section class="toolbar" aria-label="Filter products">
+            <label class="stock-toggle" for="stockFilter">
+                <input type="checkbox" id="stockFilter"> In stock only
+            </label>
+        </section>
+
+        <p id="resultsInfo" class="results-info" aria-live="polite"></p>
+
+        <!-- ===== PRODUCT GRID (the cards are made by script.js) ===== -->
+        <h2 class="visually-hidden">Product list</h2>
+        <div id="productGrid"></div>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="Footy">
+            <!-- Footer links -->
+            <nav class="FootyLinks" aria-label="Footer navigation">
+                <h2>Links</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                    <li><a href="https://www.uclansu.co.uk/" target="_blank" rel="noopener noreferrer">Students' Union (opens in a new tab)</a></li>
+                    <li><a href="https://www.lancashire.ac.uk/" target="_blank" rel="noopener noreferrer">University website (opens in a new tab)</a></li>
+                </ul>
+            </nav>
+            <!-- Footer contact details -->
+            <div class="FootyContacts">
+                <h2>Contact</h2>
+                <p>Email: suinformation@uclan.ac.uk</p>
+                <p>Phone: 01772 89 3000</p>
+            </div>
+            <!-- Footer location -->
+            <div class="FootyLocation">
+                <h2>Location</h2>
+                <p>University of Lancashire Students' Union</p>
+                <p>Fylde Road, Preston, PR1 7BY</p>
+                <p>Registered in England</p>
+                <p>Company Number: 7623917</p>
+                <p>Registered Charity Number: 1142616</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== SCRIPTS (products.js has the jumpers, script.js does the rest) ===== -->
+    <script src="products.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ===== HEAD: page settings, website icon, stylesheet ===== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ULan Student Shop: discounted University of Lancashire jumpers.">
+    <link rel="icon" type="image/png" sizes="192x192" href="resources_2026/images/favicon.png">
+    <link rel="icon" type="image/x-icon" href="resources_2026/images/favicon.ico">
+    <link rel="apple-touch-icon" href="resources_2026/images/favicon.png">
+    <link rel="stylesheet" href="stylesheet.css">
+    <script>document.documentElement.className = "js";</script>
+    <title>Student Shop | Cart</title>
+</head>
+<body>
+    <!-- ===== SKIP LINK (lets keyboard users jump to the content) ===== -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="header-inner">
+            <!-- Logo (links to the home page) and shop name -->
+            <div class="navTitle">
+                <a class="logo-link" href="index.html"><img src="resources_2026/images/logo_reverse.png" width="1711" height="641" alt="University of Lancashire logo, go to the home page"></a>
+                <p class="site-name"><span>Student</span> <span>Shop</span></p>
+            </div>
+
+            <!-- Burger menu button (opens and closes the menu) -->
+            <button type="button" class="nav-toggle" id="navToggle" aria-controls="mainMenu" aria-expanded="false">
+                <span class="burger-bar"></span>
+                <span class="nav-toggle-text">Menu</span>
+            </button>
+
+            <!-- Main menu (drops down from the burger button) -->
+            <nav class="navLinks" id="mainMenu" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html" id="cartLink" aria-current="page">Cart <span class="cart-count" id="cartCount" hidden></span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== MAIN: CART PAGE ===== -->
+    <main class="Content" id="main-content" tabindex="-1">
+        <h1 class="page-heading" id="cartHeading">Your shopping cart</h1>
+
+        <!-- Hidden message that screen readers read out when the cart changes -->
+        <p id="cartStatus" class="visually-hidden" role="status"></p>
+
+        <!-- ===== EMPTY CART MESSAGE ===== -->
+        <div id="emptyCart" class="message-box" hidden>
+            <h2>Your cart is empty</h2>
+            <p>Add a jumper and it will appear here.</p>
+            <a href="products.html" class="btn btn-primary">Continue shopping</a>
+        </div>
+
+        <!-- ===== ORDER COMPLETE MESSAGE (shown after Checkout) ===== -->
+        <div id="orderDone" class="message-box" hidden>
+            <h2>Thank you for your order</h2>
+            <p id="orderDoneText"></p>
+            <a href="products.html" class="btn btn-primary">Continue shopping</a>
+        </div>
+
+        <!-- ===== CART ITEMS (rows are made by script.js) ===== -->
+        <div id="cartLayout" class="cart-layout" hidden>
+            <section aria-label="Items in your cart">
+                <h2 class="visually-hidden">Items</h2>
+                <div id="CartItems"></div>
+                <p><button type="button" id="clearCartBtn" class="btn btn-outline">Empty cart</button></p>
+            </section>
+
+            <!-- ===== ORDER SUMMARY ===== -->
+            <aside class="cart-summary" aria-labelledby="summary-title">
+                <h2 id="summary-title">Order summary</h2>
+
+                <dl class="summary-list">
+                    <div class="summary-row"><dt>Subtotal</dt><dd id="summarySubtotal">&pound;0.00</dd></div>
+                    <div class="summary-row" id="discountRow" hidden><dt>Discount <span id="summaryCode"></span></dt><dd id="summaryDiscount">&minus;&pound;0.00</dd></div>
+                    <div class="summary-row summary-total"><dt>Total</dt><dd id="summaryTotal">&pound;0.00</dd></div>
+                </dl>
+
+                <!-- Checkout button -->
+                <button type="button" id="checkoutBtn" class="btn btn-primary checkout-btn">Checkout</button>
+
+                <!-- Discount code form -->
+                <form id="discountForm" class="discount-form" novalidate>
+                    <label for="discountCode">Discount code</label>
+                    <div class="discount-row">
+                        <input type="text" id="discountCode" name="code" autocomplete="off" aria-describedby="discountHint">
+                        <button type="submit" class="btn btn-secondary">Apply</button>
+                    </div>
+                    <p id="discountHint" class="hint">Try ULAN10, STUDENT15 or WELCOME20.</p>
+                    <p id="discountMsg" class="card-msg" role="status"></p>
+                    <button type="button" id="removeCodeBtn" class="link-btn" hidden>Remove code</button>
+                </form>
+            </aside>
+        </div>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="Footy">
+            <!-- Footer links -->
+            <nav class="FootyLinks" aria-label="Footer navigation">
+                <h2>Links</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                    <li><a href="https://www.uclansu.co.uk/" target="_blank" rel="noopener noreferrer">Students' Union (opens in a new tab)</a></li>
+                    <li><a href="https://www.lancashire.ac.uk/" target="_blank" rel="noopener noreferrer">University website (opens in a new tab)</a></li>
+                </ul>
+            </nav>
+            <!-- Footer contact details -->
+            <div class="FootyContacts">
+                <h2>Contact</h2>
+                <p>Email: suinformation@uclan.ac.uk</p>
+                <p>Phone: 01772 89 3000</p>
+            </div>
+            <!-- Footer location -->
+            <div class="FootyLocation">
+                <h2>Location</h2>
+                <p>University of Lancashire Students' Union</p>
+                <p>Fylde Road, Preston, PR1 7BY</p>
+                <p>Registered in England</p>
+                <p>Company Number: 7623917</p>
+                <p>Registered Charity Number: 1142616</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== SCRIPTS (products.js has the jumpers, script.js does the rest) ===== -->
+    <script src="products.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>

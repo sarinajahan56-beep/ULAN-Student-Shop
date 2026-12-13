@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ===== HEAD: page settings, website icon, stylesheet ===== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ULan Student Shop: discounted University of Lancashire jumpers.">
+    <link rel="icon" type="image/png" sizes="192x192" href="resources_2026/images/favicon.png">
+    <link rel="icon" type="image/x-icon" href="resources_2026/images/favicon.ico">
+    <link rel="apple-touch-icon" href="resources_2026/images/favicon.png">
+    <link rel="stylesheet" href="stylesheet.css">
+    <script>document.documentElement.className = "js";</script>
+    <title>Student Shop | Home</title>
+</head>
+<body>
+    <!-- ===== SKIP LINK (lets keyboard users jump to the content) ===== -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+        <div class="header-inner">
+            <!-- Logo (links to the home page) and shop name -->
+            <div class="navTitle">
+                <a class="logo-link" href="index.html"><img src="resources_2026/images/logo_reverse.png" width="1711" height="641" alt="University of Lancashire logo, go to the home page"></a>
+                <p class="site-name"><span>Student</span> <span>Shop</span></p>
+            </div>
+
+            <!-- Burger menu button (opens and closes the menu) -->
+            <button type="button" class="nav-toggle" id="navToggle" aria-controls="mainMenu" aria-expanded="false">
+                <span class="burger-bar"></span>
+                <span class="nav-toggle-text">Menu</span>
+            </button>
+
+            <!-- Main menu (drops down from the burger button) -->
+            <nav class="navLinks" id="mainMenu" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html" id="cartLink">Cart <span class="cart-count" id="cartCount" hidden></span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== MAIN: WELCOME MESSAGE ===== -->
+    <main class="Content" id="main-content" tabindex="-1">
+        <section class="hero" aria-labelledby="welcome-title">
+            <h1 class="homepageTitle" id="welcome-title">Welcome to the ULan Student Shop</h1>
+            <p class="homepage">
+                Every student at The University of Lancashire is automatically a member of the Students' Union.
+                We're here to make life better for students &mdash; inspiring you to succeed and achieve your goals.
+            </p>
+            <p class="homepage">
+                The University has a new name, so our jumpers from the old branding are now on sale at discounted prices.
+                Pick yours before they are gone.
+            </p>
+            <p><a class="btn btn-primary" href="products.html">Shop jumpers</a></p>
+        </section>
+
+        <!-- ===== MAIN: ABOUT THE UNIVERSITY ===== -->
+        <section class="about" aria-labelledby="about-title">
+            <h2 id="about-title">About the University of Lancashire</h2>
+            <p class="homepage">
+                The University of Lancashire is based in Preston, in the heart of Lancashire, and its story goes back to 1828.
+                Nearly two centuries later it is still built around the same idea: helping people learn, develop new skills and
+                build a career they can be proud of. Its campuses are in Preston, Burnley and West Cumbria.
+            </p>
+            <p class="homepage">
+                The University was formerly the University of Central Lancashire. Its new name, the University of Lancashire,
+                was approved in December 2024. The logo keeps the shield, the founding year and the red rose that stand for the
+                University and its home county. That is why the earlier merchandise in this shop is now reduced.
+            </p>
+            <p class="homepage">
+                The Students' Union is run by students, for students. It supports clubs, societies, volunteering and student
+                voice across the University, and this shop is part of that work.
+            </p>
+            <!-- Three fact cards -->
+            <ul class="fact-grid">
+                <li class="fact-card fact-sunrise">
+                    <h3>Founded in 1828</h3>
+                    <p>Almost 200 years of learning in Lancashire.</p>
+                </li>
+                <li class="fact-card fact-gold">
+                    <h3>Based in Preston</h3>
+                    <p>The Students' Union is on Fylde Road, in the city centre.</p>
+                </li>
+                <li class="fact-card fact-sky">
+                    <h3>Every student is a member</h3>
+                    <p>Students' Union membership is automatic, with no sign-up needed.</p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- ===== MAIN: VIDEOS (side by side) ===== -->
+        <section class="video-section" aria-labelledby="video-title">
+            <h2 id="video-title">Life at ULan</h2>
+            <div class="video-row">
+                <!-- Video 1: local video file (HTML5 video tag) -->
+                <section class="video-block" aria-labelledby="video1-title">
+                    <h3 class="video-caption" id="video1-title">Together</h3>
+                    <div class="videoEmbed">
+                        <video controls preload="metadata">
+                            <source src="resources_2026/video/video.mp4" type="video/mp4">
+                            Your browser does not support the HTML5 video tag.
+                        </video>
+                    </div>
+                </section>
+
+                <!-- Video 2: YouTube video (iframe) -->
+                <section class="video-block" aria-labelledby="video2-title">
+                    <h3 class="video-caption" id="video2-title">Our community</h3>
+                    <div class="videoIframe" id="youtubeBox">
+                        <iframe
+                            src="https://www.youtube.com/embed/vzbO3x3OUJQ"
+                            title="University of Lancashire video on YouTube"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </section>
+            </div>
+            <p class="video-fallback">
+                YouTube video not loading?
+                <a href="https://www.youtube.com/watch?v=vzbO3x3OUJQ" target="_blank" rel="noopener noreferrer">Watch it on YouTube (opens in a new tab)</a>.
+            </p>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="Footy">
+            <!-- Footer links -->
+            <nav class="FootyLinks" aria-label="Footer navigation">
+                <h2>Links</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                    <li><a href="https://www.uclansu.co.uk/" target="_blank" rel="noopener noreferrer">Students' Union (opens in a new tab)</a></li>
+                    <li><a href="https://www.lancashire.ac.uk/" target="_blank" rel="noopener noreferrer">University website (opens in a new tab)</a></li>
+                </ul>
+            </nav>
+            <!-- Footer contact details -->
+            <div class="FootyContacts">
+                <h2>Contact</h2>
+                <p>Email: suinformation@uclan.ac.uk</p>
+                <p>Phone: 01772 89 3000</p>
+            </div>
+            <!-- Footer location -->
+            <div class="FootyLocation">
+                <h2>Location</h2>
+                <p>University of Lancashire Students' Union</p>
+                <p>Fylde Road, Preston, PR1 7BY</p>
+                <p>Registered in England</p>
+                <p>Company Number: 7623917</p>
+                <p>Registered Charity Number: 1142616</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== SCRIPTS (products.js has the jumpers, script.js does the rest) ===== -->
+    <script src="products.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
